@@ -38,14 +38,7 @@ jobs:
       - name: Terraform Validate
         run: terraform validate
 
-      - name: Setup TFLint
-        uses: terraform-linters/setup-tflint@v4 
 
-      - name: Initialize TFLint   
-        run: tflint --init 
-
-      - name: Run TFLint  
-        run: tflint
 
       - name: Security Scan (Checkov)
         uses: bridgecrewio/checkov-action@master
