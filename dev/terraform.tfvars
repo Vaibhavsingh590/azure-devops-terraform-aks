@@ -26,6 +26,6 @@ enable_key_vault = true
 key_vault_sku    = "standard"
 
 # Database Credentials (will be stored in Key Vault)
-postgres_username = "postgres"
-postgres_password = "SecurePassword123!"
+postgres_username = "<postgres_username>"
+postgres_password = "<postgres_password>"
 postgres_database = "goalsdb"

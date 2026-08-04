@@ -1,5 +1,9 @@
 # Azure AKS Terraform  CI/CD Pipeline
 
+[![CI](https://github.com/Vaibhavsingh590/azure-aks-terraform-cicd-pipeline/actions/workflows/terraform-ci.yml/badge.svg)](https://github.com/Vaibhavsingh590/azure-aks-terraform-cicd-pipeline/actions/workflows/terraform-ci.yml)
+
+Azure • AKS • Terraform • GitHub Actions • DevOps • SRE
+
 ## Overview
 
 This project demonstrates an end-to-end Infrastructure as Code (IaC) and CI/CD workflow for provisioning and validating Microsoft Azure infrastructure using Terraform and GitHub Actions.
@@ -206,7 +210,7 @@ This project demonstrates practical implementation of:
 
 Vaibhav Singh
 
-Cloud & DevOps Engineer
+Site Reliability & DevOps Engineer
 
 GitHub:
 https://github.com/Vaibhavsingh590
