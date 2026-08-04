@@ -9,11 +9,11 @@ kubernetes_version      = "1.32.5"             # Kubernetes version for AKS clus
 
 # GitOps Configuration
 gitops_repo_url  = "https://github.com/itsvaibhav/gitops-configs.git" # GitOps repository for infrastructure configs (reference only)
-argocd_namespace = "argocd"                                          # Namespace where ArgoCD will be deployed
+argocd_namespace = "argocd"                                           # Namespace where ArgoCD will be deployed
 
 # Application Deployment Configuration 
 app_repo_url  = "https://github.com/itsvaibhav/gitops-configs.git" # Repository containing your application manifests
-app_repo_path = "3tire-configs"                                   # Path within app repository containing Kubernetes manifests
+app_repo_path = "3tire-configs"                                    # Path within app repository containing Kubernetes manifests
 
 tags = {
   Environment = "development"
