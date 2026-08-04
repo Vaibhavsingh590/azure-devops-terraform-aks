@@ -44,7 +44,7 @@ jobs:
           working-dir: dev
           output-file: README.md
           output-method: inject
-          git-push: "true"
+          git-push: "false"
 
       - name: Security Scan (Checkov)
         uses: bridgecrewio/checkov-action@master
